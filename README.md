@@ -49,8 +49,8 @@ Displays the top-12 most active perceptrons per hidden layer, all 10 output neur
 **Windows (PowerShell):**
 
 ```powershell
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone [https://github.com/samkiwi18/mnist-mlp-classifier-ui.git](https://github.com/samkiwi18/mnist-mlp-classifier-ui.git)
+cd mnist-mlp-classifier-ui
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
@@ -60,8 +60,8 @@ pip install torch torchvision gradio plotly pillow numpy jupyter
 **macOS / Linux:**
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone [https://github.com/samkiwi18/mnist-mlp-classifier-ui.git](https://github.com/samkiwi18/mnist-mlp-classifier-ui.git)
+cd mnist-mlp-classifier-ui
 python3 -m venv venv
 source venv/bin/activate
 pip install --upgrade pip
@@ -84,9 +84,9 @@ jupyter notebook MNIST-Notebook.ipynb
 .
 ├── MNIST-Notebook.ipynb   # Full training, evaluation, and live explorer notebook
 ├── mnist_best.pth         # Saved best model weights (generated after training)
-├── immagine.png           # Screenshot: Gradio sketchpad & prediction
-├── newplot.png            # Screenshot: Layer-by-layer activation & projection maps
-├── newplot(1).jpg         # Screenshot: Interactive perceptron graph
+├── Gradio.png           # Screenshot: Gradio sketchpad & prediction
+├── Plot.png            # Screenshot: Layer-by-layer activation & projection maps
+├── Plot_2.png         # Screenshot: Interactive perceptron graph
 └── README.md
 ```
 
