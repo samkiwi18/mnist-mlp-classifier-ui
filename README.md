@@ -49,7 +49,7 @@ Displays the top-12 most active perceptrons per hidden layer, all 10 output neur
 **Windows (PowerShell):**
 
 ```powershell
-git clone [https://github.com/samkiwi18/mnist-mlp-classifier-ui.git](https://github.com/samkiwi18/mnist-mlp-classifier-ui.git)
+git clone https://github.com/samkiwi18/mnist-mlp-classifier-ui.git
 cd mnist-mlp-classifier-ui
 python -m venv venv
 .\venv\Scripts\Activate.ps1
@@ -60,7 +60,7 @@ pip install torch torchvision gradio plotly pillow numpy jupyter
 **macOS / Linux:**
 
 ```bash
-git clone [https://github.com/samkiwi18/mnist-mlp-classifier-ui.git](https://github.com/samkiwi18/mnist-mlp-classifier-ui.git)
+git clone https://github.com/samkiwi18/mnist-mlp-classifier-ui.git
 cd mnist-mlp-classifier-ui
 python3 -m venv venv
 source venv/bin/activate
