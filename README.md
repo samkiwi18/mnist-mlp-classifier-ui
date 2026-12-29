@@ -84,9 +84,9 @@ jupyter notebook MNIST-Notebook.ipynb
 .
 ├── MNIST-Notebook.ipynb   # Full training, evaluation, and live explorer notebook
 ├── mnist_best.pth         # Saved best model weights (generated after training)
-├── Gradio.png           # Screenshot: Gradio sketchpad & prediction
-├── Plot.png            # Screenshot: Layer-by-layer activation & projection maps
-├── Plot_2.png         # Screenshot: Interactive perceptron graph
+├── Gradio.png             # Screenshot: Gradio sketchpad & prediction
+├── Plot.png               # Screenshot: Layer-by-layer activation & projection maps
+├── Plot_2.png             # Screenshot: Interactive perceptron graph
 └── README.md
 ```
 
